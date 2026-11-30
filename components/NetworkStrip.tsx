@@ -40,6 +40,12 @@ export function NetworkStrip({
             {site.label}
           </a>
         ))}
+        <a
+          href={`https://nadoo-motorcycle.vercel.app/?utm_source=ff-archive&utm_medium=${medium}&utm_campaign=nadoo-motorcycle`}
+          className={linkClass}
+        >
+          나두모터사이클
+        </a>
       </div>
     </div>
   );
