@@ -50,6 +50,7 @@ import {
   tfArchiveUrl,
 } from "@/lib/site";
 import { CoupangCard } from "@/components/CoupangCard";
+import { YoutubeTrafficLight } from "@/components/YoutubeTrafficLight";
 
 const homeDescription =
   "분노의 질주 시리즈 순서, 차 종류, 등장인물과 악당을 모은 비공식 아카이브. 2001년 분노의 질주부터 2023년 라이드 오어 다이까지.";
@@ -604,6 +605,9 @@ export default function HomePage() {
               <p className="mt-3 text-sm leading-7 text-muted">{site.blurb}</p>
             </a>
           ))}
+        </div>
+        <div className="mt-4">
+          <YoutubeTrafficLight variant="card" />
         </div>
       </section>
     </div>
